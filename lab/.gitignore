@@ -1,0 +1,41 @@
+# Lab-specific ignores
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# API keys and credentials
+*.env
+.env.*
+credentials.json
+secrets.json
+api_keys.txt
+
+# Data files
+*.csv
+*.json
+*.parquet
+*.db
+*.sqlite
+data/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
